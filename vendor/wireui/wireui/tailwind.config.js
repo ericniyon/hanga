@@ -48,4 +48,4 @@ module.exports = {
     require('./js/tailwindcss/plugins/softScrollbar'),
     require('./js/tailwindcss/plugins/appearance-none')
   ]
-}
+};

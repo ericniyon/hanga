@@ -24,4 +24,4 @@ module.exports = {
   setupFilesAfterEnv: ['jest-extended/all'],
   testEnvironment: 'jsdom',
   testMatch: ['<rootDir>/tests/TypeScript/**/*.spec.ts']
-}
+};
